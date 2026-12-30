@@ -2,8 +2,7 @@
 
 # import os # importa o módulo que permite interagir com o sistema operacional.
 
-
-produtos = []
+produtos = ['Notebook', 'Mouse', 'Teclado', 'Headset', 'Monitor'] 
 
 while True:
     # os.system('cls') # executa o comando de limpeza do Windows.
