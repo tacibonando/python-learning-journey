@@ -46,8 +46,6 @@ python-learning-journey/
 * Develop programming logic.
 * Practice problem-solving.
 * Improve Python programming skills.
-* Learn version control with Git and GitHub.
-* Build a portfolio of exercises and projects.
 
 **Running the Exercises**
 
@@ -65,5 +63,3 @@ To run any exercise locally:
 **Progress**
 
 This repository is continuously updated as I learn new Python concepts and develop new exercises and projects.
-
-Learning, practicing, and improving one line of code at a time.
